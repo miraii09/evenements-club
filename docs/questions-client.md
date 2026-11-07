@@ -50,8 +50,7 @@
 
 ### Connu / supposé / inconnu
 
-| Élément | Catégorie |---------------------------------------------------------------   Source  ---------- |
-|-----------------------------------------------------------------------------------------------------------|
+| Élément | Catégorie | Source  |
 | Inscription des étudiants aux événements, sans passer par le local | Dans le périmètre | P2 |
 | Gestion des événements et des participants par les organisateurs | Dans le périmètre, **à préciser** | P3 |
 | Suivi de la participation par le président | Dans le périmètre, **à préciser** | P5 |
@@ -66,14 +65,15 @@
 | Les étudiants ont déjà un compte ou un identifiant | **Hypothèse** | à valider (QC-03) |
 | Le statut de « membre » dépend de la cotisation payée | **Hypothèse** | à valider (QC-02, QC-28) |
 | Paiement en ligne des cotisations | **Hors périmètre initial** : on ne dit rien du moyen de paiement | à valider (QC-27) |
-|-----------------------------------------------------------------------------------------------------------------|
+
+
 ## 2. Questions pour le client
 
 
 ### A. Qui s'inscrit, et comment (P2, P7)
 
 | ID | Question | Source |
-|---|---|---|---|
+|---|---|---|
 | QC-01 | Comment l’inscription aux événements se passe-t-elle actuellement, et quels problèmes précis cela cause-t-il (temps perdu, erreurs, absences) ? | P2 |
 | QC-02 | Qu'est-ce qu'un « membre » : inscription au club, cotisation à jour, année universitaire en cours ? | P7 |
 | QC-03 | Comment identifie-t-on un étudiant ou un membre (compte à créer) ? | P2 |
@@ -84,7 +84,7 @@
 ### B. Événements et organisateurs (P1, P3)
 
 | ID | Question | Source |
-|---|---|---|---|
+|---|---|---|
 | QC-07 | « Gérer les événements » : créer, modifier, annuler, publier, clôturer , Quelles opérations exactement ? | P3 |
 | QC-08 | « Gérer les participants » : voir la liste, inscrire ou retirer quelqu'un à la main, valider, exporter ? | P3 |
 | QC-09 | Les ateliers, conférences et sorties ont-ils des règles différentes (capacité, inscription, prix) ? | P1 |
@@ -93,7 +93,7 @@
 ### C. Places, liste d'attente, priorité (P6, P7)
 
 | ID | Question | Source |
-|---|---|---|---|
+|---|---|---|
 | QC-11 | Qui fixe le nombre de places d'un événement ? Peut-il changer après l'ouverture des inscriptions ? | P6 |
 | QC-12 | Quand une place se libère, qui est prévenu : Selon quel ordre, le premier de la liste d'attente ou tous ? | P6 |
 | QC-14 | De combien de temps dispose la personne prévenue pour confirmer ? Que se passe-t-il si elle ne répond pas ? | P6 |
@@ -104,7 +104,7 @@
 ### D. Absences et conséquences (P8)
 
 | ID | Question | Source |
-|---|---|---|---|
+|---|---|---|
 | QC-18 | Comment constate-t-on qu'un inscrit « n'est pas venu » (pointage à l'entrée) ? | P8 |
 | QC-19 | Quelles conséquences souhaitez-vous (avertissement, suspension des inscriptions, perte de priorité, autre) ? À partir de combien d'absences ? | P8 |
 | QC-20 | À partir de quand une annulation est-elle « trop tardive » et compte-t-elle comme une absence ? | P6, P8 |
@@ -114,7 +114,7 @@
 ### E. Clôture et dernière minute (P9, P10)
 
 | ID | Question | Source |
-|---|---|---|---|
+|---|---|---|
 | QC-23 | « Plusieurs jours à l'avance » : combien de jours ? Est-ce identique pour tous les types d'événement ? | P9 |
 | QC-24 | Après la liste définitive, les étudiants peuvent-ils encore s'inscrire (P10) ? Dans quelles conditions : places restantes, désistements, liste d'attente ? | P9, P10 |
 | QC-25 | Après la liste définitive, une place libérée est-elle réattribuée, et à qui ? | P6, P9 |
@@ -123,7 +123,7 @@
 ### F. Cotisations (P4)
 
 | ID | Question | Source |
-|---|---|---|---|
+|---|---|---|
 | QC-27 | « Encaisse » : la plateforme doit-elle faire payer en ligne, ou seulement enregistrer des paiements faits au local ? | P4 |
 | QC-28 | Montant et durée de validité d'une cotisation ? Le statut de membre dépend-il du paiement ? Que se passe-t-il à l'expiration ? | P4, P7 |
 | QC-29 | De quoi le trésorier a-t-il besoin (liste des cotisants, relances, bilans) ? | P4 |
@@ -131,13 +131,13 @@
 ### G. Suivi par le président (P5)
 
 | ID | Question | Source |
-|---|---|---|---|
+|---|---|---|
 | QC-30 | Quels indicateurs de participation (inscrits, présents, absents, par événement, par période, par membre) ? | P5 |
 
 ### H. Qualités et contexte (P11)
 
 | ID | Question | Source |
-|---|---|---|---|
+|---|---|---|
 | QC-32 | « Simple » : quel indicateur retenir (temps pour s'inscrire, nombre d'étapes, utilisable sans explication)? | P11 |
 | QC-33 | « Moderne » : que signifie-t-il concrètement pour le club ? Des exemples de ce que vous appréciez ? | P11 |
 | QC-34 | Depuis quels appareils la plateforme doit-elle être utilisée ? | P11 |
