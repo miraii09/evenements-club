@@ -51,6 +51,7 @@
 ### Connu / supposé / inconnu
 
 | Élément | Catégorie | Source  |
+|---|---|---|
 | Inscription des étudiants aux événements, sans passer par le local | Dans le périmètre | P2 |
 | Gestion des événements et des participants par les organisateurs | Dans le périmètre, **à préciser** | P3 |
 | Suivi de la participation par le président | Dans le périmètre, **à préciser** | P5 |
