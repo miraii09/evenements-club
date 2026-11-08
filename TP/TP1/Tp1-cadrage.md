@@ -4,6 +4,9 @@
 3BIS1 
 
 **Référentiel de la demande client**
+
+| N° | Phrase de la demande |
+|---|---|
 | P1 | L'université souhaite disposer d'une application permettant aux enseignants de réserver facilement des salles. |
 | P2 | Les enseignants doivent pouvoir consulter les salles disponibles et effectuer une réservation. |
 | P3 | L'administration souhaite également pouvoir consulter les réservations et gérer les salles. |
@@ -83,8 +86,10 @@
 
 ### Critique de REQ-F-06 et REQ-NF-02 (Q8)
 
-| **REQ-F-06** — Le système doit permettre à l'administration de gérer les salles. | « Gérer » est ambigu , l'exigence n'est pas vérifiable. | **Point ouvert** : Quelles opérations l'administration doit-elle pouvoir faire sur les salles ?
-| **REQ-NF-02** — L'application doit être accessible depuis un ordinateur **et** un smartphone. | La demande dit « ordinateur **ou** téléphone » « Téléphone » devient « smartphone ». « Le système doit être accessible depuis un ordinateur ou un téléphone. » **Points ouverts** : faut-il les deux à la fois ? |
+| Exigence de l'autre équipe | Problème | point ouvert |
+|---|---|---|
+| **REQ-F-06** — Le système doit permettre à l'administration de gérer les salles. | « Gérer » est ambigu et regroupe plusieurs idées : l'exigence n'est pas vérifiable. | **Point ouvert** : quelles opérations l'administration doit-elle pouvoir faire sur les salles ? |
+| **REQ-NF-02** — L'application doit être accessible depuis un ordinateur **et** un smartphone. | « Ou » est devenu « et », « téléphone » est devenu « smartphone », « système » est devenu « application ». | « Le système doit être accessible depuis un ordinateur ou un téléphone. » **Point ouvert** : faut-il les deux à la fois ? |
 
 ### « Simple à utiliser » (Q9)
 
