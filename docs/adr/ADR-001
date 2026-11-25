@@ -1,0 +1,29 @@
+# ADR-001 — Architecture en couches
+
+**Statut :** acceptée
+
+## Contexte
+
+Le club a besoin d'une plateforme d'inscription simple, développée par une petite équipe. Les règles métier sont nombreuses et se combinent (capacité, liste d'attente, priorité des membres, absences, clôture des inscriptions). Elles doivent pouvoir être testées sans passer par HTTP.
+
+## Décision
+
+Un **monolithe en couches** :
+
+- **API** : reçoit les requêtes HTTP et renvoie les réponses (code, message).
+- **Service** : applique les règles métier (RM, REQ).
+- **Dépôt** : lit et enregistre les données.
+- **Base de données** : stocke les étudiants, les événements, les inscriptions et les cotisations.
+
+Chaque couche n'appelle que la couche juste en dessous.
+
+## Solutions écartées
+
+- **Microservices** : trop lourd pour la taille de l'équipe et du projet.
+- **Règles métier dans l'API** : elles seraient mélangées à HTTP et difficiles à tester seules.
+
+## Conséquences
+
+- Chaque règle métier vit à un seul endroit : le Service.
+- Le Service se teste sans HTTP et sans base de données réelle.
+- Les diagrammes de séquence montrent toujours le chemin API, Service, Dépôt.
