@@ -1,0 +1,142 @@
+openapi: 3.0.3
+info:
+  title: Inscriptions aux événements du club
+  version: 1.0.0
+paths:
+  /inscriptions:
+    get:
+      summary: Voir mes inscriptions et mon rang (US-04)
+      parameters:
+        - name: numeroEtudiant
+          in: query
+          required: true
+          schema:
+            type: string
+            example: "20241234"
+      responses:
+        "200":
+          description: Inscriptions à venir de l'étudiant, avec leur statut et leur rang
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Inscription"
+        "400":
+          description: Numéro d'inscription absent ou inconnu
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Erreur"
+    post:
+      summary: S'inscrire à un événement (US-01)
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/DemandeInscription"
+      responses:
+        "201":
+          description: Inscription créée (confirmée, ou en attente avec son rang)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Inscription"
+        "400":
+          description: Demande refusée par une règle (numéro d'inscription absent ou inconnu)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Erreur"
+        "409":
+          description: Conflit avec l'état actuel (inscriptions fermées, déjà inscrit, 2 absences ce semestre, limite de 3 événements, liste d'attente pleine)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Erreur"
+  /evenements/{evenement}/inscriptions/{numeroEtudiant}:
+    delete:
+      summary: Se désinscrire d'un événement (US-02)
+      parameters:
+        - name: evenement
+          in: path
+          required: true
+          schema:
+            type: string
+            example: A
+        - name: numeroEtudiant
+          in: path
+          required: true
+          schema:
+            type: string
+            example: "20241234"
+      responses:
+        "200":
+          description: Désinscription effectuée, avec l'étudiant promu s'il y en a un
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Desinscription"
+        "400":
+          description: Numéro d'inscription absent
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Erreur"
+        "409":
+          description: Conflit avec l'état actuel (aucune inscription, inscriptions fermées)
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Erreur"
+components:
+  schemas:
+    DemandeInscription:
+      type: object
+      required: [numeroEtudiant, evenement]
+      properties:
+        numeroEtudiant:
+          type: string
+          example: "20241234"
+        evenement:
+          type: string
+          example: A
+    Inscription:
+      type: object
+      properties:
+        numeroEtudiant:
+          type: string
+          example: "20241234"
+        evenement:
+          type: string
+          example: B
+        statut:
+          type: string
+          enum: [confirmée, en attente]
+          example: en attente
+        rang:
+          type: integer
+          nullable: true
+          description: Rang sur la liste d'attente (absent si l'inscription est confirmée)
+          example: 3
+    Desinscription:
+      type: object
+      properties:
+        numeroEtudiant:
+          type: string
+          example: "20241234"
+        evenement:
+          type: string
+          example: B
+        etudiantPromu:
+          type: string
+          nullable: true
+          description: Numéro d'inscription de l'étudiant qui obtient la place libérée
+          example: "20245678"
+    Erreur:
+      type: object
+      properties:
+        message:
+          type: string
+          example: La liste d'attente de cet événement est pleine.
