@@ -18,7 +18,6 @@
 | US-13 | Retirer une absence | REQ-F-20 | Could | Non |
 | US-15 | Attestations de participation | R14 | Won't | Non |
 
-Non couvertes : aucune exigence fonctionnelle (REQ-F) n'est sans story.
 
 ## Justification des priorités
 
@@ -27,6 +26,3 @@ Non couvertes : aucune exigence fonctionnelle (REQ-F) n'est sans story.
 - **Could** : R13 dit que les événements du semestre seront importés depuis le planning du club ; créer, modifier ou annuler un événement peut donc attendre. US-13 est en Could car il n'intervient qu'en cas d'erreur de pointage.
 - **Won't** : US-15, reportée par le client (R14).
 
-## Stories prêtes
-
-Une story est prête si elle a une priorité, au moins 2 critères d'acceptation et aucune question ouverte qui bloque. US-01, US-02, US-03, US-04, US-10 et US-14 sont prêtes. Les autres n'ont pas encore de critères d'acceptation (ou, pour US-05, une fonction à valider auprès du client) : leurs critères seront écrits au prochain raffinement.
