@@ -44,7 +44,7 @@ paths:
               schema:
                 $ref: "#/components/schemas/Inscription"
         "400":
-          description: Demande refusée par une règle (numéro d'inscription absent ou inconnu)
+          description: Demande refusée par une règle (numéro d'inscription absent ou inconnu, événement inconnu)
           content:
             application/json:
               schema:
