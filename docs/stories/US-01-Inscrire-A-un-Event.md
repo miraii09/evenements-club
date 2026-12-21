@@ -54,13 +54,13 @@ Situation (lundi 30 novembre 2026, 10h00 ; semestre du 15 septembre 2026 au 31 j
 Pourquoi 400 ou 409 : **400** quand la demande elle-même est fausse (numéro absent ou inconnu) ; **409** quand la demande est correcte mais l'état actuel l'empêche (liste pleine, déjà inscrit, inscriptions fermées, limite de 3 événements, absences). Une même demande peut donc recevoir 409 aujourd'hui et 201 demain, jamais 400 puis 201 sans changer la demande.
 
 ## Critères d'acceptation
-- [ ] Étant donné que l'atelier Python (A) a 9 confirmés sur 10 places, quand Ali s'inscrit à A, alors son inscription est confirmée immédiatement.
-- [ ] Étant donné que la conférence IA (B) est complète avec Sarra (membre) puis Omar (non-membre) en attente, quand Ali s'inscrit à B, alors il est placé sur la liste d'attente au rang 3 et il voit son rang.
-- [ ] Étant donné que la conférence IA (B) est complète avec Sarra (membre) puis Omar (non-membre) en attente, quand Yassine (membre) s'inscrit à B, alors il est placé au rang 2 et Omar passe au rang 3.
-- [ ] Étant donné que l'atelier Robotique (D) a 20 personnes en attente, quand Ali s'inscrit à D, alors l'inscription est refusée et un message indique que la liste d'attente est pleine.
-- [ ] Étant donné que Nour a 2 absences ce semestre (5 octobre et 9 novembre), quand elle s'inscrit à A, alors l'inscription est refusée et un message indique qu'elle est bloquée jusqu'à la fin du semestre.
-- [ ] Étant donné que A a lieu le jeudi 3 décembre à 14h00, quand Ali s'inscrit le mardi 1er décembre à 14h00, alors l'inscription est refusée et un message indique que les inscriptions sont fermées.
-- [ ] Étant donné que Mehdi est inscrit ou en attente sur 3 événements à venir, quand il s'inscrit à A, alors l'inscription est refusée et un message indique la limite de 3 événements.
+- [x] Étant donné que l'atelier Python (A) a 9 confirmés sur 10 places, quand Ali s'inscrit à A, alors son inscription est confirmée immédiatement.
+- [x] Étant donné que la conférence IA (B) est complète avec Sarra (membre) puis Omar (non-membre) en attente, quand Ali s'inscrit à B, alors il est placé sur la liste d'attente au rang 3 et il voit son rang.
+- [x] Étant donné que la conférence IA (B) est complète avec Sarra (membre) puis Omar (non-membre) en attente, quand Yassine (membre) s'inscrit à B, alors il est placé au rang 2 et Omar passe au rang 3.
+- [x] Étant donné que l'atelier Robotique (D) a 20 personnes en attente, quand Ali s'inscrit à D, alors l'inscription est refusée et un message indique que la liste d'attente est pleine.
+- [x] Étant donné que Nour a 2 absences ce semestre (5 octobre et 9 novembre), quand elle s'inscrit à A, alors l'inscription est refusée et un message indique qu'elle est bloquée jusqu'à la fin du semestre.
+- [x] Étant donné que A a lieu le jeudi 3 décembre à 14h00, quand Ali s'inscrit le mardi 1er décembre à 14h00, alors l'inscription est refusée et un message indique que les inscriptions sont fermées.
+- [x] Étant donné que Mehdi est inscrit ou en attente sur 3 événements à venir, quand il s'inscrit à A, alors l'inscription est refusée et un message indique la limite de 3 événements.
 
 ## Questions ouvertes
 - Ligne 19 : le client ne donne pas la durée des événements. Un étudiant peut-il être inscrit à deux événements qui se chevauchent ? Hypothèse en attendant : oui, aucune règle ne l'interdit.
